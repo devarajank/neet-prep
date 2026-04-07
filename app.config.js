@@ -1,0 +1,35 @@
+import "dotenv/config";
+
+export default {
+  expo: {
+    name: "NEET Prep",
+    slug: "neet-prep",
+    version: "1.0.0",
+    orientation: "portrait",
+    icon: "./assets/icon.png",
+    userInterfaceStyle: "dark",
+    newArchEnabled: true,
+    splash: {
+      image: "./assets/splash-icon.png",
+      resizeMode: "contain",
+      backgroundColor: "#0F172A",
+    },
+    ios: {
+      supportsTablet: true,
+    },
+    android: {
+      adaptiveIcon: {
+        foregroundImage: "./assets/adaptive-icon.png",
+        backgroundColor: "#0F172A",
+      },
+      edgeToEdgeEnabled: true,
+    },
+    web: {
+      favicon: "./assets/favicon.png",
+    },
+    plugins: ["expo-font"],
+    extra: {
+      geminiApiKey: process.env.GEMINI_API_KEY,
+    },
+  },
+};
